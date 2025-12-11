@@ -204,4 +204,4 @@ jwt.expiration=86400000
 
 ## 👨‍💻 Author
 
-Student Mini Project - RideShare Backend
+DHAIRYA MOTTA!
